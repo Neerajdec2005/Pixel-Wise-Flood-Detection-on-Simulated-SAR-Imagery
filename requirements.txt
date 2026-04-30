@@ -1,0 +1,5 @@
+rasterio
+segmentation-models-pytorch
+albumentations
+torchmetrics
+matplotlib
